@@ -1,0 +1,3 @@
+---
+byte[] map
+geometry_msgs/Point origin

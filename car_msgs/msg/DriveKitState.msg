@@ -1,0 +1,9 @@
+std_msgs/UInt8 brake_enabled
+std_msgs/UInt8 brake_transition
+std_msgs/UInt8 brake_operator_override
+std_msgs/UInt8 throttle_enabled
+std_msgs/UInt8 throttle_transition
+std_msgs/UInt8 throttle_operator_override
+std_msgs/UInt8 steering_enabled
+std_msgs/UInt8 steering_transition
+std_msgs/UInt8 steering_operator_override

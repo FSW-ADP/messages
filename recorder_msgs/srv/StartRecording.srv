@@ -1,0 +1,8 @@
+string path
+string[] topics
+string[] can
+bool mcap
+bool hdf
+---
+bool result
+string reason

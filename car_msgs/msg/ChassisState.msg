@@ -1,0 +1,10 @@
+std_msgs/Bool right_indicator
+std_msgs/Bool left_indicator
+std_msgs/Bool right_indicator_switching
+std_msgs/Bool left_indicator_switching
+std_msgs/Float64 rpm
+std_msgs/UInt8 fuel_level
+std_msgs/UInt8 state_of_charge
+std_msgs/UInt8 accelerator_paddle
+std_msgs/UInt8 brake_paddle
+std_msgs/UInt8 gear

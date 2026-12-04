@@ -1,0 +1,3 @@
+std_msgs/Header header
+RectangleFreeSpace rfs
+uint32 station_id

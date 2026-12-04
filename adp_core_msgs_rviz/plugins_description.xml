@@ -1,0 +1,26 @@
+<library path="adp_core_msgs_rviz">
+
+    <!-- Displays plugins -->
+  
+    <class name="adp_core_msgs_rviz/ObjectArray"
+           type="rviz_plugins::AdpObjectArrayDisplay"
+           base_class_type="rviz_common::Display">
+      <description>
+        Convert an array of objects to markers and display them.
+      </description>
+      <message_type>adp_core_msgs::msg::ObjectArrayStamped</message_type>
+    </class>
+
+    <!--
+    -->
+    <class name="adp_core_msgs_rviz/ObjectTrajectoryArray"
+            type="rviz_plugins::AdpObjectTrajectoryArrayDisplay"
+            base_class_type="rviz_common::Display">
+        <description>
+            Convert an array of objects to markers and display them.
+        </description>
+        <message_type>adp_core_msgs::msg::ObjectTrajectoryArrayStamped</message_type>
+    </class>
+
+
+  </library>
